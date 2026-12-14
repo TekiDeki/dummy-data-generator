@@ -4,7 +4,7 @@ Generate test data locally - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/dummy-data-generator/
 
-Source: https://github.com/TekiDeki/Dummy-Data-Generator
+Source: https://github.com/TekiDeki/dummy-data-generator
 
 ## Features
 
